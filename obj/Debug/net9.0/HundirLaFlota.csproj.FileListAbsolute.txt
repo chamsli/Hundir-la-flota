@@ -1,0 +1,14 @@
+C:\Users\smart dell\Desktop\HundirLaFlota\bin\Debug\net9.0\HundirLaFlota.exe
+C:\Users\smart dell\Desktop\HundirLaFlota\bin\Debug\net9.0\HundirLaFlota.deps.json
+C:\Users\smart dell\Desktop\HundirLaFlota\bin\Debug\net9.0\HundirLaFlota.runtimeconfig.json
+C:\Users\smart dell\Desktop\HundirLaFlota\bin\Debug\net9.0\HundirLaFlota.dll
+C:\Users\smart dell\Desktop\HundirLaFlota\bin\Debug\net9.0\HundirLaFlota.pdb
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.AssemblyInfoInputs.cache
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.AssemblyInfo.cs
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.csproj.CoreCompileInputs.cache
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.dll
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\refint\HundirLaFlota.dll
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.pdb
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.genruntimeconfig.cache
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\ref\HundirLaFlota.dll

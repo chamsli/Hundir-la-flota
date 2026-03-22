@@ -7,12 +7,13 @@ public class Juego
     public Juego()
     {
         jugador = new Jugador("Jugador");
-        cpu = new Cpu();
+        cpu = new Cpu("Cpu");
         render = new Renderizador();
     }
 
     public void Iniciar()
     {
         render.MostrarBienvenida();
+        Flota.CrearFlota();
     }
 }

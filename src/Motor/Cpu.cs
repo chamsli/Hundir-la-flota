@@ -1,8 +1,8 @@
 public class Cpu : Jugador
 {
-    public Cpu() : base("CPU")
+    public Cpu(string Nombre) : base( Nombre)
     {
-        
+       
     }
 
 }

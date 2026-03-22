@@ -12,3 +12,4 @@ C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\refint\HundirLaFlota.
 C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.pdb
 C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.genruntimeconfig.cache
 C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\ref\HundirLaFlota.dll
+C:\Users\smart dell\Desktop\HundirLaFlota\obj\Debug\net9.0\HundirLaFlota.sourcelink.json

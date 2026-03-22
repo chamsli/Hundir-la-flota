@@ -7,12 +7,12 @@ public class Casilla
     public Barco? Barco { get; set; }
     public bool Disparada { get; set; }
 
-
     public Casilla(int Fila, int Columna)
     {
         this.Fila = Fila;
         this.Columna = Columna;
-
+        Barco = null;
+        Disparada = false;
     }
 
     public bool EstaVacia => Barco == null;
@@ -20,5 +20,6 @@ public class Casilla
     public bool EsImpacto => Disparada && Barco != null;
 
     public bool EsAgua => Disparada && Barco == null;
+
 
 }

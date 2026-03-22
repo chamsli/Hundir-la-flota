@@ -11,10 +11,17 @@ public class Jugador
     {
         this.Nombre = Nombre;
         Tablero = new Tablero();
+        Disparo = 0;
+        Aciertos = 0;
+        Fallos = 0;
     }
     public virtual void RegistrarDisparo(ResultadoDisparo resultado)
     {
-
+        Disparo++;
+        if (resultado == ResultadoDisparo.Agua)
+            Fallos++;
+        else if (resultado == ResultadoDisparo.Impacto || resultado == ResultadoDisparo.Hundido)
+            Aciertos++;
     }
     public void ColocarFlotaAleatoria()
     {

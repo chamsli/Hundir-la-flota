@@ -2,27 +2,27 @@ using System.ComponentModel;
 
 public class Tablero
 {
-    private Casilla[,] grid;
+    private Casilla[,] casillas;
 
    
 
     public Tablero()
     {
-        grid = new Casilla[10, 10];
+        casillas = new Casilla[10, 10];
         
 
         for (int f = 0; f < 10; f++)
         {
             for (int c = 0; c < 10; c++)
             {
-                grid[f, c] = new Casilla(f, c);
+                casillas[f, c] = new Casilla(f, c);
             }
         }
     }
 
     public Casilla ObtenerCasilla(int Fila, int Columna)
     {
-        return grid[Fila, Columna];
+        return casillas[Fila, Columna];
     }
     public bool PuedeColocar(Barco Barco, int Fila, int Columna, bool esHorizontal)
     {
@@ -41,9 +41,9 @@ public class Tablero
             int f = esHorizontal ? Fila : Fila + i;
             int c = esHorizontal ? Columna + i : Columna;
 
-            if (!grid[Fila, Columna].EstaVacia) return false;
+            if (!casillas[Fila, Columna].EstaVacia) return false;
 
-            if (!grid[f, c].EstaVacia)
+            if (!casillas[f, c].EstaVacia)
                 return false;
 
             for (int df = -1; df <= 1; df++)
@@ -55,7 +55,7 @@ public class Tablero
                     int nc = c + dc;
                     if (nf >= 0 && nf < 10 && nc >= 0 && nc < 10)
                     {
-                        if (!grid[nf, nc].EstaVacia)
+                        if (!casillas[nf, nc].EstaVacia)
                             return false;
                     }
                 }
@@ -74,8 +74,8 @@ public class Tablero
         {
             int f = esHorizontal ? Fila : Fila + i;
             int c = esHorizontal ? Columna + i : Columna;
-            grid[f, c].Barco = Barco;
-            Barco.Casillas.Add(grid[f, c]);
+            casillas[f, c].Barco = Barco;
+            Barco.Casillas.Add(casillas[f, c]);
         }
 
     }
@@ -88,7 +88,7 @@ public class Tablero
 
         casilla.Disparada=true;
 
-        if(casilla.EsAgua)
+        if(casilla.EstaVacia)
         return ResultadoDisparo.Agua;
 
         Barco barco = casilla.Barco!;
@@ -98,5 +98,26 @@ public class Tablero
         else return ResultadoDisparo.Impacto;
     }
 
-    
+    public bool TodosHundidos
+    {
+        get
+        {
+            foreach (var casilla in casillas)
+                if (casilla.Barco != null && !casilla.Barco.EstaHundido)
+                    return false;
+            return true;
+        }
+    }
+    public int BarcosRestantes
+    {
+        get
+        {
+            var barcos = new HashSet<Barco>();
+            foreach (var casilla in casillas)
+                if (casilla.Barco != null && !casilla.Barco.EstaHundido)
+                    barcos.Add(casilla.Barco);
+            return barcos.Count;
+        }
+    }
+
 }

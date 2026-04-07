@@ -1,33 +1,46 @@
 public class Jugador
 {
-    private string Nombre { get; set; }
-    private Tablero Tablero { get; }
-    private int Disparo { get; set; }
-    private int Aciertos { get; set; }
-    private int Fallos { get; set; }
-    private double Precision { get; set; }
+    public string Nombre { get; set; }
+    public Tablero Tablero { get; private set; }
+    public int Disparos { get; private set; }
+    public int Aciertos { get; private set; }
+    public int Fallos { get; private set; }
+    public double Precision => Disparos == 0 ? 0 : (double)Aciertos / Disparos * 100;
 
     public Jugador(string Nombre)
     {
         this.Nombre = Nombre;
         Tablero = new Tablero();
-        Disparo = 0;
+        Disparos = 0;
         Aciertos = 0;
         Fallos = 0;
     }
     public virtual void RegistrarDisparo(ResultadoDisparo resultado)
     {
-        Disparo++;
+        Disparos++;
         if (resultado == ResultadoDisparo.Agua)
             Fallos++;
         else if (resultado == ResultadoDisparo.Impacto || resultado == ResultadoDisparo.Hundido)
             Aciertos++;
     }
-    public void ColocarFlotaAleatoria()
-    {
+    // public void ColocarFlotaAleatoria(List<Barco> barcos)
+    // {
+    //     Random rnd = new Random();
+    //     foreach (var barco in barcos)
+    //     {
+    //         bool colocado = false;
+    //         while (!colocado)
+    //         {
+    //             int fila = rnd.Next(10);
+    //             int columna = rnd.Next(10);
+    //             bool esHorizontal = rnd.Next(2) == 0;
+    //             if (Tablero.PuedeColocar(barco, fila, columna, esHorizontal))
+    //             {
+    //                 Tablero.ColocarBarco(barco, fila, columna, esHorizontal);
+    //                 colocado = true;
+    //             }
+    //         }
+    //     }
 
-    }
-    
-
-
+    // }
 }

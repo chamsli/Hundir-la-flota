@@ -8,7 +8,6 @@ public class Juego
 
     public Juego()
     {
-
         render = new Renderizador();
         faseActual = Fase.Colocacion;
     }
@@ -19,14 +18,14 @@ public class Juego
         jugador = new Jugador("Jugador");
         cpu = new Cpu("Cpu");
 
-
+        // Fase de colocación
 
         ColocarFlotaJugador();
         cpu.ColocarFlotaAleatoria(Flota.CrearFlota());
-        Flota.CrearFlota();
+        
         faseActual = Fase.Batalla;
         render.MostrarMensaje("¡Comienza la batalla!");
-
+        // Bucle de batalla
         while (faseActual == Fase.Batalla)
         {
             if (!TurnoJugador()) break;
@@ -38,16 +37,9 @@ public class Juego
         bool ganóJugador = cpu.Tablero.TodosHundidos;
         render.MostrarResultadoFinal(ganóJugador, jugador);
 
-
-
-
-
-
-
-
     }
 
-            private void ColocarFlotaJugador()
+    private void ColocarFlotaJugador()
     {
         var barcos = Flota.CrearFlota();
         foreach (var barco in barcos)

@@ -4,7 +4,7 @@
     {
         Juego juego = new Juego();
         juego.Iniciar();
-        Tablero Jugador = new();
+        // Tablero Jugador = new();
         // Tablero Cpu = new();
         // Renderizador render = new Renderizador();
         // var barcosJugador = Flota.CrearFlota();
@@ -15,11 +15,6 @@
 
         // Cpu.Disparar(2, 4);
         // Cpu.Disparar(5, 5);
-
-
-
-
-
 
 
         // static void MostrarTablerosBatalla(Tablero propio, Tablero enemigo)

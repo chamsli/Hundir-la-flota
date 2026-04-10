@@ -4,8 +4,6 @@ public class Cpu : Jugador
     private int indiceObjetivo;
     public Cpu(string Nombre) : base(Nombre)
     {
-
-
         objetivos = new List<(int, int)>();
         for (int f = 0; f < 10; f++)
             for (int c = 0; c < 10; c++)

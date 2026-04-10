@@ -2,6 +2,7 @@ public class Renderizador
 {
     public void MostrarBienvenida()
     {
+        Console.Clear();
         Console.WriteLine("HUNDIR LA FLOTA");
 
     }
@@ -73,7 +74,7 @@ public class Renderizador
     }
     public (int fila, int columna) PedirCoordenada()
     {
-        Console.Write("Coordenada : ");
+        Console.Write("Coordenada (ej. B7): ");
         string input = Console.ReadLine().ToUpper();
         char letra = input[0];
         int fila = letra - 'A';
